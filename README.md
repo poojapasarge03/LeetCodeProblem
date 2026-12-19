@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/poojapasarge03/LeetCodeProblem/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/poojapasarge03/LeetCodeProblem/tree/master/0058-length-of-last-word) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/poojapasarge03/LeetCodeProblem/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 ## String Matching
 |  |
 | ------- |
@@ -42,4 +43,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/poojapasarge03/LeetCodeProblem/tree/master/0035-search-insert-position) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/poojapasarge03/LeetCodeProblem/tree/master/0744-find-smallest-letter-greater-than-target) |
+## Hash Table
+|  |
+| ------- |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/poojapasarge03/LeetCodeProblem/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
+## Counting
+|  |
+| ------- |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/poojapasarge03/LeetCodeProblem/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 <!---LeetCode Topics End-->
